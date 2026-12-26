@@ -73,7 +73,7 @@ struct SettingsView: View {
                     NavigationLink("Credits", destination: CreditsView())
                 }
                 
-                Section(header: HeaderLabel(text: "Exploit", icon: "ant")) {
+                Section {
                     Picker("", selection: $selectedMethod) {
                         ForEach(method.allCases, id: \.self) { method in
                             Text(method.rawValue).tag(method)
@@ -92,6 +92,8 @@ struct SettingsView: View {
                     }
                     
                     NavigationLink("Modify Offsets", destination: OffsetManagementView())
+                } header: {
+                    HeaderLabel(text: "Exploit", icon: "ant")
                 } footer: {
                     Text("Auto uses DarkSword on iOS 16-26 and Terminus on iOS 27.0-27.2.1. Terminus requires an exact device/build ANE profile.")
                 }
