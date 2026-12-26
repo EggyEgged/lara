@@ -377,9 +377,10 @@ static const KRWTargetProfile kProfiles[] = {
         .imageSize = 0x3f20000ULL,
         .traceRingBase = 0xfffffff00aeebe00ULL,
         .traceRingCounter = 0xfffffff00af03e00ULL,
-        // Final page-aligned 0x3000 bytes before __LINKINFO (staticBase +
-        // imageSize), in the anonymous writable prelink tail.
-        .scratchBase = 0xfffffff00af29000ULL,
+        // Exact-build __KLDDATA,__bss ends at 0xfffffff00acc4241 while the
+        // writable segment ends at 0xfffffff00acc8000.  Use the final
+        // page-aligned 0x3000 bytes of that loader-zeroed linker padding.
+        .scratchBase = 0xfffffff00acc5000ULL,
         .scratchSize = 0x3000ULL,
         .textExecBase = 0xfffffff00a190000ULL,
         .textExecProbeSize = 0x100000ULL,
