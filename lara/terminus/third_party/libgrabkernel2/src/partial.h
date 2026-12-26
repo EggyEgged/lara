@@ -1,1 +1,1 @@
-#include "../include/partial.h"
+#include "../../partial/include/partial.h"
