@@ -17,6 +17,12 @@ struct CreditsView: View {
                 LinkCreditCell(name: "wh1te4ever", description: "Made darksword-kexploit-fun", url: "https://github.com/wh1te4ever") {
                     LinkCreditIcon(url: "https://github.com/wh1te4ever.png")
                 }
+                LinkCreditCell(name: "0xjohnny", description: "Terminus ANE kernel exploit and memory-access library", url: "https://x.com/0xjohnny") {
+                    LinkCreditIcon(url: "https://x.com/0xjohnny.png")
+                }
+                LinkCreditCell(name: "ecc521", description: "Freed-page KASLR slide resolver", url: "https://x.com/ecc521") {
+                    LinkCreditIcon(url: "https://x.com/ecc521.png")
+                }
                 LinkCreditCell(name: "Duy Tran", description: "Various remotecall-related improvements and features", url: "https://github.com/khanhduytran0") {
                     LinkCreditIcon(url: "https://github.com/khanhduytran0.png")
                 }

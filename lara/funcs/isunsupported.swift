@@ -36,10 +36,16 @@ func isunsupported() -> Bool {
         return true
     }
     
-    if v.majorVersion > 26 {
+    if v.majorVersion > 27 {
         return true
     }
-    
+
+    // iOS 27.0 through 27.2.1 is supported through the Terminus ANE backend.
+    if v.majorVersion == 27 {
+        if v.minorVersion > 2 { return true }
+        if v.minorVersion == 2 && v.patchVersion > 1 { return true }
+    }
+
     if v.majorVersion == 26 {
         if v.minorVersion > 0 { return true }
         if v.minorVersion == 0 && v.patchVersion > 1 { return true }

@@ -4,7 +4,7 @@
   <br>
   <h1>LARA</h1>
 
-  <p>A customization toolbox that utilizes DarkSword. iOS 17.0 - iOS 18.7.1 & iOS 26.0.x, excluding M5 and A19.</p>
+  <p>A customization toolbox that utilizes DarkSword and the Terminus ANE memory-access backend. iOS 17.0 - iOS 18.7.1, iOS 26.0.x & iOS 27.0 - iOS 27.2.1, excluding M5 and A19.</p>
   <p>iOS 16.7.2 has been tested on A12 (iPhone XS Max). Other iOS 16.x versions may also work, but have not been tested yet.</p>
   <p>star this repo please :P</p>
 </div>
@@ -43,9 +43,12 @@
 | iOS 17.0 - iOS 18.7.1 | Supported |
 | iOS 18.7.2+ | Not Supported |
 | iOS 26.0 - iOS 26.0.1 | Supported |
-| iOS 26.1+ | Not Supported |
+| iOS 26.1 - iOS 26.9 | Not Supported |
+| iOS 27.0 - iOS 27.2.1 | Supported (Terminus ANE backend) ² |
+| iOS 27.3+ | Not Supported |
 
 ¹ While *technically* affected by the exploit lara abuses, offsets havent been found for these versions and lara therefore doesnt support them.
+² iOS 27.x support uses the Terminus ANE kernel read/write library and requires an exact device/build profile (A13 through A20 Pro; iOS 27.0 - 27.2.1).
 
 Important Notes:
 - This tool does **not** work on M5 or A19 (Pro) devices regardless of iOS version because of MIE.
@@ -133,7 +136,8 @@ Important Notes:
 - opa334 for the kernel exploit poc, ChOma and XPF
 - AppInstaller iOS for help with offsets
 - AlfieCG for libgrabkernel2
-- 0xjohnny for the OTA Update blocker implementation 
+- 0xjohnny for the OTA Update blocker implementation and the Terminus ANE kernel memory-access library
+- ecc521 for the freed-page KASLR slide resolver used by Terminus
 - Everyone who contributed! (Visible <a href="https://github.com/rooootdev/lara/graphs/contributors">Here</a>)
 
 <br> 

@@ -15,6 +15,20 @@ enum method: String, CaseIterable {
     case hybrid = "Hybrid"
 }
 
+enum kernelbackend: Int, CaseIterable {
+    case auto = 0
+    case darksword = 1
+    case terminus = 2
+
+    var title: String {
+        switch self {
+        case .auto: return "Auto"
+        case .darksword: return "DarkSword"
+        case .terminus: return "Terminus"
+        }
+    }
+}
+
 enum fmAppsDisplayMode: String, CaseIterable {
     case UUID = "UUID"
     case bundleID = "Bundle ID"
@@ -40,6 +54,7 @@ struct SettingsView: View {
     @State private var importingkcache: Bool = false
     @State private var showkcachetips: Bool = false
     @State private var stashingKRWNow: Bool = false
+    @AppStorage("kernelBackend") private var selectedKernelBackend: kernelbackend = .auto
     
     @AppStorage("logsdisplaymode") private var selectedlogdisplaymode: logsdisplaymode = .toolbar
     @AppStorage("loggerNoBS") private var loggerNoBS: Bool = true
@@ -65,8 +80,20 @@ struct SettingsView: View {
                         }
                     }
                     .pickerStyle(.segmented)
+
+                    Picker("Kernel Backend", selection: $selectedKernelBackend) {
+                        ForEach(kernelbackend.allCases, id: \.self) { backend in
+                            Text(backend.title).tag(backend)
+                        }
+                    }
+                    .pickerStyle(.segmented)
+                    .onChange(of: selectedKernelBackend) { backend in
+                        ds_set_kernel_backend(Int32(backend.rawValue))
+                    }
                     
                     NavigationLink("Modify Offsets", destination: OffsetManagementView())
+                } footer: {
+                    Text("Auto uses DarkSword on iOS 16-26 and Terminus on iOS 27.0-27.2.1. Terminus requires an exact device/build ANE profile.")
                 }
                 
                 // kernelcache

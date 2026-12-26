@@ -143,6 +143,10 @@ final class laramgr: ObservableObject {
                     self.kernbase = ds_get_kernel_base()
                     self.kernslide = ds_get_kernel_slide()
                     self.logmsg("\n(ds) exploit success!")
+                    if ds_is_terminus_active() {
+                        self.logmsg("(terminus) ANE memory backend active")
+                        globallogger.log("(terminus) ANE memory backend active")
+                    }
                     self.logmsg(String(format: "(ds) kernel_base:  0x%llx", self.kernbase))
                     self.logmsg(String(format: "(ds) kernel_slide: 0x%llx\n", self.kernslide))
                     globallogger.log("(ds) exploit success!")

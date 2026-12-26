@@ -27,6 +27,25 @@
 		15F024352FBB9510004BD090 /* podBackgroundViewDark.visualstyleset in Resources */ = {isa = PBXBuildFile; fileRef = 15F023FC2FBB9510004BD090 /* podBackgroundViewDark.visualstyleset */; };
 		9F4A1D2F3C4E567890123456 /* lara/lib/libxpf.dylib in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 9F4A1D2E3C4E567890123456 /* lara/lib/libxpf.dylib */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
 		9F4A1D423C4E567890123456 /* lara/lib/libgrabkernel2.dylib in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 9F4A1D413C4E567890123456 /* lara/lib/libgrabkernel2.dylib */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		9F4A1D623C4E56789012345A /* lara/terminus/resources/read_template.hwx in Resources */ = {isa = PBXBuildFile; fileRef = 9F4A1D723C4E56789012345A /* lara/terminus/resources/read_template.hwx */; };
+		9F4A1D623C4E56789012345B /* lara/terminus/resources/read_h12_template.hwx in Resources */ = {isa = PBXBuildFile; fileRef = 9F4A1D723C4E56789012345B /* lara/terminus/resources/read_h12_template.hwx */; };
+		9F4A1D623C4E56789012345C /* lara/terminus/resources/write_max_template.hwx in Resources */ = {isa = PBXBuildFile; fileRef = 9F4A1D723C4E56789012345C /* lara/terminus/resources/write_max_template.hwx */; };
+		9F4A1D623C4E56789012345D /* lara/terminus/resources/write_exact6_template.hwx in Resources */ = {isa = PBXBuildFile; fileRef = 9F4A1D723C4E56789012345D /* lara/terminus/resources/write_exact6_template.hwx */; };
+		9F4A1D623C4E56789012345E /* lara/terminus/resources/zero_template.hwx in Resources */ = {isa = PBXBuildFile; fileRef = 9F4A1D723C4E56789012345E /* lara/terminus/resources/zero_template.hwx */; };
+		9F4A1D623C4E56789012345F /* lara/terminus/resources/zero_h12_template.hwx in Resources */ = {isa = PBXBuildFile; fileRef = 9F4A1D723C4E56789012345F /* lara/terminus/resources/zero_h12_template.hwx */; };
+		9F4A1D623C4E567890123460 /* lara/terminus/resources/zero_h18_template.hwx in Resources */ = {isa = PBXBuildFile; fileRef = 9F4A1D723C4E567890123460 /* lara/terminus/resources/zero_h18_template.hwx */; };
+		9F4A1D803C4E5678901201 /* lara/terminus/krw/krw.m in Sources */ = {isa = PBXBuildFile; fileRef = 9F4A1D903C4E5678901201 /* lara/terminus/krw/krw.m */; };
+		9F4A1D803C4E5678901202 /* lara/terminus/krw/krw_api.m in Sources */ = {isa = PBXBuildFile; fileRef = 9F4A1D903C4E5678901202 /* lara/terminus/krw/krw_api.m */; };
+		9F4A1D803C4E5678901203 /* lara/terminus/krw/hwx_layout.m in Sources */ = {isa = PBXBuildFile; fileRef = 9F4A1D903C4E5678901203 /* lara/terminus/krw/hwx_layout.m */; };
+		9F4A1D803C4E5678901204 /* lara/terminus/krw/target_profile.m in Sources */ = {isa = PBXBuildFile; fileRef = 9F4A1D903C4E5678901204 /* lara/terminus/krw/target_profile.m */; };
+		9F4A1D803C4E5678901205 /* lara/terminus/krw/transport.m in Sources */ = {isa = PBXBuildFile; fileRef = 9F4A1D903C4E5678901205 /* lara/terminus/krw/transport.m */; };
+		9F4A1D803C4E5678901206 /* lara/terminus/krw/libkrw_conformance.m in Sources */ = {isa = PBXBuildFile; fileRef = 9F4A1D903C4E5678901206 /* lara/terminus/krw/libkrw_conformance.m */; };
+		9F4A1D803C4E5678901207 /* lara/terminus/kaslr/kaslr_slide.c in Sources */ = {isa = PBXBuildFile; fileRef = 9F4A1D903C4E5678901207 /* lara/terminus/kaslr/kaslr_slide.c */; };
+		9F4A1D803C4E5678901208 /* lara/terminus/kaslr/leak.c in Sources */ = {isa = PBXBuildFile; fileRef = 9F4A1D903C4E5678901208 /* lara/terminus/kaslr/leak.c */; };
+		9F4A1D803C4E5678901209 /* lara/terminus/third_party/libgrabkernel2/src/appledb.m in Sources */ = {isa = PBXBuildFile; fileRef = 9F4A1D903C4E5678901209 /* lara/terminus/third_party/libgrabkernel2/src/appledb.m */; };
+		9F4A1D803C4E567890120A /* lara/terminus/third_party/libgrabkernel2/src/grabkernel.m in Sources */ = {isa = PBXBuildFile; fileRef = 9F4A1D903C4E567890120A /* lara/terminus/third_party/libgrabkernel2/src/grabkernel.m */; };
+		9F4A1D803C4E567890120B /* lara/terminus/third_party/libgrabkernel2/src/utils.m in Sources */ = {isa = PBXBuildFile; fileRef = 9F4A1D903C4E567890120B /* lara/terminus/third_party/libgrabkernel2/src/utils.m */; };
+		9F4A1D803C4E567890120C /* lara/terminus/third_party/partial/src/partial.m in Sources */ = {isa = PBXBuildFile; fileRef = 9F4A1D903C4E567890120C /* lara/terminus/third_party/partial/src/partial.m */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXCopyFilesBuildPhase section */
@@ -80,8 +99,27 @@
 		A1B2C3D4E5F60002A1B2C3D4 /* lara/kexploit/ota.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = lara/kexploit/ota.h; sourceTree = "<group>"; };
 		A1B2C3D4E5F60003A1B2C3D4 /* lara/kexploit/screentime.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = lara/kexploit/screentime.m; sourceTree = "<group>"; };
 		A1B2C3D4E5F60004A1B2C3D4 /* lara/kexploit/screentime.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = lara/kexploit/screentime.h; sourceTree = "<group>"; };
+		9F4A1D723C4E56789012345A /* lara/terminus/resources/read_template.hwx */ = {isa = PBXFileReference; lastKnownFileType = file; path = lara/terminus/resources/read_template.hwx; sourceTree = "<group>"; };
+		9F4A1D723C4E56789012345B /* lara/terminus/resources/read_h12_template.hwx */ = {isa = PBXFileReference; lastKnownFileType = file; path = lara/terminus/resources/read_h12_template.hwx; sourceTree = "<group>"; };
+		9F4A1D723C4E56789012345C /* lara/terminus/resources/write_max_template.hwx */ = {isa = PBXFileReference; lastKnownFileType = file; path = lara/terminus/resources/write_max_template.hwx; sourceTree = "<group>"; };
+		9F4A1D723C4E56789012345D /* lara/terminus/resources/write_exact6_template.hwx */ = {isa = PBXFileReference; lastKnownFileType = file; path = lara/terminus/resources/write_exact6_template.hwx; sourceTree = "<group>"; };
+		9F4A1D723C4E56789012345E /* lara/terminus/resources/zero_template.hwx */ = {isa = PBXFileReference; lastKnownFileType = file; path = lara/terminus/resources/zero_template.hwx; sourceTree = "<group>"; };
+		9F4A1D723C4E56789012345F /* lara/terminus/resources/zero_h12_template.hwx */ = {isa = PBXFileReference; lastKnownFileType = file; path = lara/terminus/resources/zero_h12_template.hwx; sourceTree = "<group>"; };
+		9F4A1D723C4E567890123460 /* lara/terminus/resources/zero_h18_template.hwx */ = {isa = PBXFileReference; lastKnownFileType = file; path = lara/terminus/resources/zero_h18_template.hwx; sourceTree = "<group>"; };
 		CC1C8B392F71DF9C00206982 /* lara.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = lara.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		CC6842DF2F8311C300B08EB0 /* libSystem.B.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libSystem.B.tbd; path = usr/lib/libSystem.B.tbd; sourceTree = SDKROOT; };
+		9F4A1D903C4E5678901201 /* lara/terminus/krw/krw.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = lara/terminus/krw/krw.m; sourceTree = "<group>"; };
+		9F4A1D903C4E5678901202 /* lara/terminus/krw/krw_api.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = lara/terminus/krw/krw_api.m; sourceTree = "<group>"; };
+		9F4A1D903C4E5678901203 /* lara/terminus/krw/hwx_layout.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = lara/terminus/krw/hwx_layout.m; sourceTree = "<group>"; };
+		9F4A1D903C4E5678901204 /* lara/terminus/krw/target_profile.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = lara/terminus/krw/target_profile.m; sourceTree = "<group>"; };
+		9F4A1D903C4E5678901205 /* lara/terminus/krw/transport.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = lara/terminus/krw/transport.m; sourceTree = "<group>"; };
+		9F4A1D903C4E5678901206 /* lara/terminus/krw/libkrw_conformance.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = lara/terminus/krw/libkrw_conformance.m; sourceTree = "<group>"; };
+		9F4A1D903C4E5678901207 /* lara/terminus/kaslr/kaslr_slide.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = lara/terminus/kaslr/kaslr_slide.c; sourceTree = "<group>"; };
+		9F4A1D903C4E5678901208 /* lara/terminus/kaslr/leak.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = lara/terminus/kaslr/leak.c; sourceTree = "<group>"; };
+		9F4A1D903C4E5678901209 /* lara/terminus/third_party/libgrabkernel2/src/appledb.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = lara/terminus/third_party/libgrabkernel2/src/appledb.m; sourceTree = "<group>"; };
+		9F4A1D903C4E567890120A /* lara/terminus/third_party/libgrabkernel2/src/grabkernel.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = lara/terminus/third_party/libgrabkernel2/src/grabkernel.m; sourceTree = "<group>"; };
+		9F4A1D903C4E567890120B /* lara/terminus/third_party/libgrabkernel2/src/utils.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = lara/terminus/third_party/libgrabkernel2/src/utils.m; sourceTree = "<group>"; };
+		9F4A1D903C4E567890120C /* lara/terminus/third_party/partial/src/partial.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = lara/terminus/third_party/partial/src/partial.m; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
@@ -89,6 +127,30 @@
 			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
 			membershipExceptions = (
 				Info.plist,
+				terminus/resources/read_template.hwx,
+				terminus/resources/read_h12_template.hwx,
+				terminus/resources/write_max_template.hwx,
+				terminus/resources/write_exact6_template.hwx,
+				terminus/resources/zero_template.hwx,
+				terminus/resources/zero_h12_template.hwx,
+				terminus/resources/zero_h18_template.hwx,
+				terminus/krw/krw.m,
+				terminus/krw/krw_api.m,
+				terminus/krw/hwx_layout.m,
+				terminus/krw/target_profile.m,
+				terminus/krw/transport.m,
+				terminus/krw/libkrw_conformance.m,
+				terminus/kaslr/kaslr_slide.c,
+				terminus/kaslr/leak.c,
+				terminus/third_party/libgrabkernel2/src/appledb.m,
+				terminus/third_party/libgrabkernel2/src/grabkernel.m,
+				terminus/third_party/libgrabkernel2/src/utils.m,
+				terminus/third_party/partial/src/partial.m,
+				terminus/LICENSE.txt,
+				terminus/readme.md,
+				terminus/third_party/README.md,
+				terminus/third_party/libgrabkernel2/LICENSE,
+				terminus/third_party/partial/LICENSE,
 			);
 			target = CC1C8B382F71DF9C00206982 /* lara */;
 		};
@@ -341,6 +403,13 @@
 				15F024322FBB9510004BD090 /* replacement.materialrecipe in Resources */,
 				15F024342FBB9510004BD090 /* modulesBackground.materialrecipe in Resources */,
 				15F024352FBB9510004BD090 /* podBackgroundViewDark.visualstyleset in Resources */,
+				9F4A1D623C4E56789012345A /* lara/terminus/resources/read_template.hwx in Resources */,
+				9F4A1D623C4E56789012345B /* lara/terminus/resources/read_h12_template.hwx in Resources */,
+				9F4A1D623C4E56789012345C /* lara/terminus/resources/write_max_template.hwx in Resources */,
+				9F4A1D623C4E56789012345D /* lara/terminus/resources/write_exact6_template.hwx in Resources */,
+				9F4A1D623C4E56789012345E /* lara/terminus/resources/zero_template.hwx in Resources */,
+				9F4A1D623C4E56789012345F /* lara/terminus/resources/zero_h12_template.hwx in Resources */,
+				9F4A1D623C4E567890123460 /* lara/terminus/resources/zero_h18_template.hwx in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -372,6 +441,18 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				9F4A1D803C4E5678901201 /* lara/terminus/krw/krw.m in Sources */,
+				9F4A1D803C4E5678901202 /* lara/terminus/krw/krw_api.m in Sources */,
+				9F4A1D803C4E5678901203 /* lara/terminus/krw/hwx_layout.m in Sources */,
+				9F4A1D803C4E5678901204 /* lara/terminus/krw/target_profile.m in Sources */,
+				9F4A1D803C4E5678901205 /* lara/terminus/krw/transport.m in Sources */,
+				9F4A1D803C4E5678901206 /* lara/terminus/krw/libkrw_conformance.m in Sources */,
+				9F4A1D803C4E5678901207 /* lara/terminus/kaslr/kaslr_slide.c in Sources */,
+				9F4A1D803C4E5678901208 /* lara/terminus/kaslr/leak.c in Sources */,
+				9F4A1D803C4E5678901209 /* lara/terminus/third_party/libgrabkernel2/src/appledb.m in Sources */,
+				9F4A1D803C4E567890120A /* lara/terminus/third_party/libgrabkernel2/src/grabkernel.m in Sources */,
+				9F4A1D803C4E567890120B /* lara/terminus/third_party/libgrabkernel2/src/utils.m in Sources */,
+				9F4A1D803C4E567890120C /* lara/terminus/third_party/partial/src/partial.m in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -517,6 +598,8 @@
 					"$(inherited)",
 					"$(SRCROOT)/lara",
 					"$(SRCROOT)/lara/kexploit",
+					"$(SRCROOT)/lara/terminus/krw",
+					"$(SRCROOT)/lara/terminus/kaslr",
 				);
 				INFOPLIST_FILE = lara/Info.plist;
 				INFOPLIST_KEY_LSSupportsOpeningDocumentsInPlace = YES;
@@ -536,6 +619,11 @@
 					"$(PROJECT_DIR)/lara/lib",
 				);
 				MARKETING_VERSION = 0.2;
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-lcompression",
+					"-lz",
+				);
 				PRODUCT_BUNDLE_IDENTIFIER = com.roooot.lara;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
@@ -569,6 +657,8 @@
 					"$(inherited)",
 					"$(SRCROOT)/lara",
 					"$(SRCROOT)/lara/kexploit",
+					"$(SRCROOT)/lara/terminus/krw",
+					"$(SRCROOT)/lara/terminus/kaslr",
 				);
 				INFOPLIST_FILE = lara/Info.plist;
 				INFOPLIST_KEY_LSSupportsOpeningDocumentsInPlace = YES;
@@ -588,6 +678,11 @@
 					"$(PROJECT_DIR)/lara/lib",
 				);
 				MARKETING_VERSION = 0.2;
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-lcompression",
+					"-lz",
+				);
 				PRODUCT_BUNDLE_IDENTIFIER = com.roooot.lara;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;

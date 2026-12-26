@@ -7,6 +7,7 @@
 #import <Foundation/Foundation.h>
 
 #import "darksword.h"
+#import "krw.h"
 #import "offsets.h"
 #import "utils.h"
 #import "vnode.h"
